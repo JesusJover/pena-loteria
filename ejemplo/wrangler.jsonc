@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pena-loteria",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // Publica en https://pena-loteria.<tu-subdominio>.workers.dev
+  "workers_dev": true,
+  // Para usar tu propio dominio (tiene que estar en tu cuenta de Cloudflare):
+  // "routes": [{ "pattern": "loteria.example.com", "custom_domain": true }],
+  "assets": { "directory": "./public", "run_worker_first": ["/api/*"] },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,12 @@
+0 Ana 11110
+1 Bruno 22221
+2 Carla 33332
+3 Diego 44443
+4 Elena 55554
+5 Félix 66665
+6 Gala 77776
+7 Hugo 88887
+8 Irene 99948
+9 Jaime 10109
+X Karla 20202
+5 Bar de la plaza 30305 comun

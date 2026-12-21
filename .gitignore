@@ -1,0 +1,19 @@
+node_modules/
+.wrangler/
+.dev.vars
+.DS_Store
+
+# Datos de la peña: nombres, números, fotos y dominio. No se suben.
+/fotos/
+/decimos/
+/historial/*.txt
+/wrangler.jsonc
+/public/decimos.js
+/public/fotos/
+/public/og.jpg
+
+# Generados por "npm run preparar" y "npm run fotos"
+/public/index.html
+/public/2025.json
+/public/historial.js
+/public/fotos.js

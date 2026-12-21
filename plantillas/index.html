@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Los décimos de la peña</title>
+<meta name="description" content="Comprobador automático de los décimos de la peña para la Lotería de Navidad.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{WEB}}/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Nos ha tocado? Los décimos de la peña">
+<meta property="og:description" content="Comprueba en directo si alguno de nuestros décimos de Navidad tiene premio.">
+<meta property="og:image" content="{{WEB}}/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bombo dorado con los números de la peña ante un telón rojo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#a3122a">
+<link rel="icon" href="bola.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band hero">
+  <div class="ancho">
+    <div class="marcador">
+      <h1>Los décimos de la peña</h1>
+      <p id="estado" class="estado" role="status">Consultando resultados…</p>
+      <p id="cifra" class="cifra">&nbsp;</p>
+      <p id="detalle" class="detalle">&nbsp;</p>
+      <div class="botones">
+        <button id="actualizar" class="principal">Comprobar ahora</button>
+        <button id="compartir">Compartir resumen</button>
+      </div>
+      <p id="hora" class="hora"></p>
+    </div>
+    <svg id="bombo" viewBox="0 0 440 470" role="img" aria-label="Bombo dorado con las bolas de la peña"></svg>
+  </div>
+</header>
+
+<nav aria-label="Secciones">
+  <a href="#decimos">Décimos</a><a href="#museo">Museo</a><a href="#historial">Historial</a>
+</nav>
+
+<main class="band" id="decimos">
+  <div class="ancho">
+    <div class="titulo">
+      <h2>Todos los décimos</h2>
+      <div class="filtros" role="group" aria-label="Filtrar décimos">
+        <button id="f-todos" aria-pressed="true">Todos</button>
+        <button id="f-premiados" aria-pressed="false">Premiados</button>
+      </div>
+    </div>
+    <ul id="lista" class="decimos"></ul>
+    <p id="vacio" class="vacio" hidden></p>
+  </div>
+</main>
+
+<section class="band museo" id="museo">
+  <div class="ancho">
+    <h2>Museo de la fama</h2>
+    <p class="intro">Quién ha ganado más en los sorteos anteriores. Con los mismos euros se comparte puesto.</p>
+    <ol id="cuadros"></ol>
+    <p id="sin-estrenar" class="intro"></p>
+  </div>
+</section>
+
+<section class="band pasados" id="historial">
+  <div class="ancho">
+    <h2>Sorteos anteriores</h2>
+    <p id="balance" class="intro"></p>
+    <div id="sorteos"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="ancho">
+    <p>Resultados provisionales, leídos de RTVE. Importes por décimo. Antes de cobrar o tirar nada, confirma el número en la <a href="https://www.loteriasyapuestas.es/es/resultados/loteria-navidad" rel="noopener">lista oficial de Loterías</a>.</p>
+    <p><a id="modo" href="?prueba">Probar los números de 2026 en el sorteo de 2025</a></p>
+  </div>
+</footer>
+<dialog id="foto" aria-labelledby="foto-titulo">
+  <form method="dialog"><h2 id="foto-titulo"></h2><button id="foto-cerrar">Cerrar</button></form>
+  <img id="foto-img" alt="">
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

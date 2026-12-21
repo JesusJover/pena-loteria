@@ -1,0 +1,19 @@
+{
+  "name": "pena-loteria",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "npm run -s preparar && wrangler dev",
+    "deploy": "npm test && wrangler deploy",
+    "test": "npm run -s preparar && node --test",
+    "fotos": "node scripts/fotos.js",
+    "preparar": "node scripts/preparar.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "wrangler": "^4.172.1"
+  }
+}
