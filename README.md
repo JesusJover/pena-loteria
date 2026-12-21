@@ -95,3 +95,7 @@ En `public/decimos.js`, cambia los números y las fechas de `SORTEO`. Revisa tam
 - En directo solo comprueba el sorteo de Navidad. El Niño solo está en el historial.
 
 Proyecto sin relación con Loterías y Apuestas del Estado ni con RTVE.
+
+## Licencia
+
+[MIT](LICENSE).
